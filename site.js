@@ -6,8 +6,8 @@ const systemTheme = window.matchMedia("(prefers-color-scheme: light)");
 function updateThemeButton() {
   const theme = document.documentElement.dataset.theme ||
     (systemTheme.matches ? "light" : "dark");
-  themeToggle.textContent = theme === "dark" ? "Tema claro" : "Tema oscuro";
-  themeToggle.setAttribute("aria-label", `Activar ${themeToggle.textContent.toLowerCase()}`);
+  themeToggle.textContent = theme === "dark" ? "Light theme" : "Dark theme";
+  themeToggle.setAttribute("aria-label", `Switch to ${themeToggle.textContent.toLowerCase()}`);
 }
 
 themeToggle.addEventListener("click", () => {
@@ -33,7 +33,7 @@ function filterProjects(category) {
   for (const button of filters.querySelectorAll("button")) {
     button.setAttribute("aria-pressed", String(button.dataset.filter === category));
   }
-  projectCount.textContent = `${count} de ${cards.length} proyectos`;
+  projectCount.textContent = `${count} of ${cards.length} projects`;
 }
 
 for (const button of filters.querySelectorAll("button")) {
@@ -59,7 +59,7 @@ function updatePreviews() {
       image.dataset.gif : image.dataset.poster;
     if (image.getAttribute("src") !== source) image.setAttribute("src", source);
   }
-  motionToggle.textContent = paused ? "Reproducir demos" : "Pausar demos";
+  motionToggle.textContent = paused ? "Play demos" : "Pause demos";
   motionToggle.setAttribute("aria-pressed", String(paused));
 }
 

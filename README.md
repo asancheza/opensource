@@ -1,48 +1,48 @@
 # Open Source
 
-Catálogo de los proyectos open source de [asancheza](https://github.com/asancheza), con una estética cercana a Linear: tipografía grande, fondos sobrios, separadores finos, temas claro y oscuro, y secciones amplias con demos en primer plano.
+An open source project catalog by [asancheza](https://github.com/asancheza), with a Linear-inspired aesthetic: large typography, understated backgrounds, fine dividers, light and dark themes, and spacious sections with prominent demos.
 
-**[Explorar el catálogo](https://alejandrosanchezacosta.com/opensource/)**
+**[Explore the catalog](https://alejandrosanchezacosta.com/opensource/)**
 
-| Proyecto | Descripción | Web | Código |
+| Project | Description | Website | Source |
 | --- | --- | --- | --- |
-| Kube HEC | Forwarder optimizado de logs a Splunk. | [Web](https://alejandrosanchezacosta.com/kube-hec/) | [GitHub](https://github.com/asancheza/kube-hec) |
-| Kube Commander | Gestión de múltiples clusters de Kubernetes. | [Web](https://alejandrosanchezacosta.com/kube-commander/) | [GitHub](https://github.com/asancheza/kube-commander) |
-| KubeGraph | Visualización gráfica de recursos y dependencias de Kubernetes. | [Web](https://alejandrosanchezacosta.com/kubegraph/) | [GitHub](https://github.com/asancheza/kubegraph) |
-| CloudTidy | Limpieza de recursos en múltiples clouds. | [Web](https://alejandrosanchezacosta.com/cloudtidy/) | [GitHub](https://github.com/asancheza/cloudtidy) |
-| Cloud Dojo | Simulador de laboratorios Cloud. | [Web](https://alejandrosanchezacosta.com/cloud-dojo/) | [GitHub](https://github.com/asancheza/cloud-dojo) |
-| ArgoRun | Ejecución de workflows de Argo. | [Web](https://alejandrosanchezacosta.com/argorun/) | [GitHub](https://github.com/asancheza/argorun) |
-| AgentDeck | Ejecución de agentes de IA en múltiples terminales compartiendo contexto. | [Web](https://alejandrosanchezacosta.com/agentdeck/) | [GitHub](https://github.com/asancheza/agentdeck) |
-| Git Friendly | Para tener commits más bonitos y estructurados. | [Web](https://alejandrosanchezacosta.com/git-friendly/) | [GitHub](https://github.com/asancheza/git-friendly) |
-| Podtui | Interfaz de terminal para gestionar contenedores Podman. | [Web](https://alejandrosanchezacosta.com/podtui/) | [GitHub](https://github.com/asancheza/podtui) |
-| Agent Harbor | Control plane ligero para agentes, con sandboxes aislados, archivos persistentes y auto-sleep. | [Web](https://alejandrosanchezacosta.com/agent-harbor/) | [GitHub](https://github.com/asancheza/agent-harbor) |
+| Kube HEC | An optimized log forwarder for Splunk. | [Website](https://alejandrosanchezacosta.com/kube-hec/) | [GitHub](https://github.com/asancheza/kube-hec) |
+| Kube Commander | Manage multiple Kubernetes clusters. | [Website](https://alejandrosanchezacosta.com/kube-commander/) | [GitHub](https://github.com/asancheza/kube-commander) |
+| KubeGraph | Visualize Kubernetes resources and their dependencies. | [Website](https://alejandrosanchezacosta.com/kubegraph/) | [GitHub](https://github.com/asancheza/kubegraph) |
+| CloudTidy | Clean up resources across multiple clouds. | [Website](https://alejandrosanchezacosta.com/cloudtidy/) | [GitHub](https://github.com/asancheza/cloudtidy) |
+| Cloud Dojo | A cloud lab simulator. | [Website](https://alejandrosanchezacosta.com/cloud-dojo/) | [GitHub](https://github.com/asancheza/cloud-dojo) |
+| ArgoRun | Run Argo workflows. | [Website](https://alejandrosanchezacosta.com/argorun/) | [GitHub](https://github.com/asancheza/argorun) |
+| AgentDeck | Run AI agents across multiple terminals with shared context. | [Website](https://alejandrosanchezacosta.com/agentdeck/) | [GitHub](https://github.com/asancheza/agentdeck) |
+| Git Friendly | Create clearer, better-structured Git commits. | [Website](https://alejandrosanchezacosta.com/git-friendly/) | [GitHub](https://github.com/asancheza/git-friendly) |
+| Podtui | A terminal interface for managing Podman containers. | [Website](https://alejandrosanchezacosta.com/podtui/) | [GitHub](https://github.com/asancheza/podtui) |
+| Agent Harbor | A lightweight control plane for agents, with isolated sandboxes, persistent files and auto-sleep. | [Website](https://alejandrosanchezacosta.com/agent-harbor/) | [GitHub](https://github.com/asancheza/agent-harbor) |
 
-## Desarrollo local
+## Local development
 
-Sitio estático sin dependencias ni compilación. Desde la raíz del repositorio:
+A static website with no dependencies or build step. From the repository root:
 
 ```sh
 python3 -m http.server 8000
 ```
 
-Abre <http://localhost:8000>. Los proyectos, imágenes estáticas y enlaces funcionan sin JavaScript; JavaScript añade filtros por categoría, cambio de tema y reproducción de GIFs visibles. El tema inicial respeta la preferencia del sistema y el cambio manual dura hasta recargar la página.
+Open <http://localhost:8000>. Projects, static images and links work without JavaScript; JavaScript adds category filters, theme switching and playback of visible GIFs. The initial theme follows your system preference, and a manual selection lasts until you reload the page.
 
 ## Demos
 
-Cada proyecto tiene una vista previa amplia. Kube Commander, KubeGraph y ArgoRun utilizan sus grabaciones publicadas, enlazadas desde sus webs originales. Los otros siete GIFs son recorridos grabados de las webs públicas de los proyectos (en CloudTidy, de su simulador web con datos sintéticos), no grabaciones de aplicaciones ejecutándose contra infraestructura real. Cada vista previa indica su procedencia.
+Each project has a large preview. Kube Commander, KubeGraph and ArgoRun use their published recordings, linked from their original websites. The other seven GIFs are recorded tours of the projects' public websites (CloudTidy uses its web simulator with synthetic data), not recordings of applications running against real infrastructure. Each preview identifies its source.
 
-Los GIFs locales están en `media/`, junto con un PNG estático del inicio de cada recorrido. Las animaciones solo se cargan cuando entran en pantalla, se pueden pausar y respetan `prefers-reduced-motion`. Sin JavaScript se muestran las imágenes estáticas.
+Local GIFs are stored in `media/`, alongside a static PNG from the start of each tour. Animations load only when they enter the viewport, can be paused and respect `prefers-reduced-motion`. Static images are shown when JavaScript is disabled.
 
-## Publicación
+## Publishing
 
-GitHub Pages publica la raíz de la rama `main`. El archivo `.nojekyll` permite servir los archivos directamente.
+GitHub Pages publishes the root of the `main` branch. The `.nojekyll` file allows files to be served directly.
 
-El dominio `alejandrosanchezacosta.com` está configurado en el sitio principal `asancheza/asancheza.github.io`. Este sitio de proyecto hereda el dominio y se publica en `/opensource/`. No añadas un archivo `CNAME` aquí: el dominio pertenece al sitio principal. Los recursos locales usan rutas relativas para funcionar bajo esa subruta.
+The domain `alejandrosanchezacosta.com` is configured on the main website, `asancheza/asancheza.github.io`. This project website inherits the domain and is published at `/opensource/`. Do not add a `CNAME` file here: the domain belongs to the main website. Local assets use relative paths to work under this subpath.
 
-## Contribuir
+## Contributing
 
-Para actualizar el catálogo, modifica las secciones de `index.html` y la tabla de este README. Puedes proponer cambios mediante un issue o pull request. Para reportar problemas o contribuir a una herramienta, utiliza el repositorio de ese proyecto.
+To update the catalog, edit the sections in `index.html` and the table in this README. Propose changes through an issue or pull request. To report problems or contribute to a tool, use that project's repository.
 
-## Licencia
+## License
 
-El código de este catálogo se distribuye bajo la [licencia MIT](LICENSE). No incluye el código de las herramientas enlazadas: cada proyecto conserva su propia licencia.
+This catalog's code is distributed under the [MIT license](LICENSE). It does not include the linked tools' source code: each project retains its own license.
