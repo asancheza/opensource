@@ -15,6 +15,7 @@ Catálogo de los proyectos open source de [asancheza](https://github.com/asanche
 | AgentDeck | Ejecución de agentes de IA en múltiples terminales compartiendo contexto. | [Web](https://alejandrosanchezacosta.com/agentdeck/) | [GitHub](https://github.com/asancheza/agentdeck) |
 | Git Friendly | Para tener commits más bonitos y estructurados. | [Web](https://alejandrosanchezacosta.com/git-friendly/) | [GitHub](https://github.com/asancheza/git-friendly) |
 | Podtui | Interfaz de terminal para gestionar contenedores Podman. | [Web](https://alejandrosanchezacosta.com/podtui/) | [GitHub](https://github.com/asancheza/podtui) |
+| Agent Harbor | Control plane ligero para agentes, con sandboxes aislados, archivos persistentes y auto-sleep. | [Web](https://alejandrosanchezacosta.com/agent-harbor/) | [GitHub](https://github.com/asancheza/agent-harbor) |
 
 ## Desarrollo local
 
@@ -28,7 +29,7 @@ Abre <http://localhost:8000>. Los proyectos, imágenes estáticas y enlaces func
 
 ## Demos
 
-Cada proyecto tiene una vista previa amplia. Kube Commander, KubeGraph y ArgoRun utilizan sus grabaciones publicadas, enlazadas desde sus webs originales. Los otros seis GIFs son recorridos grabados de las webs públicas de los proyectos (en CloudTidy, de su simulador web con datos sintéticos), no grabaciones de aplicaciones ejecutándose contra infraestructura real. Cada vista previa indica su procedencia.
+Cada proyecto tiene una vista previa amplia. Kube Commander, KubeGraph y ArgoRun utilizan sus grabaciones publicadas, enlazadas desde sus webs originales. Los otros siete GIFs son recorridos grabados de las webs públicas de los proyectos (en CloudTidy, de su simulador web con datos sintéticos), no grabaciones de aplicaciones ejecutándose contra infraestructura real. Cada vista previa indica su procedencia.
 
 Los GIFs locales están en `media/`, junto con un PNG estático del inicio de cada recorrido. Las animaciones solo se cargan cuando entran en pantalla, se pueden pausar y respetan `prefers-reduced-motion`. Sin JavaScript se muestran las imágenes estáticas.
 
