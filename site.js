@@ -42,3 +42,42 @@ for (const button of filters.querySelectorAll("button")) {
 filterProjects("all");
 filters.hidden = false;
 projectCount.hidden = false;
+
+const motionToggle = document.querySelector("#motion-toggle");
+const reducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)");
+const previews = [...document.querySelectorAll("img[data-gif]")];
+const visiblePreviews = new Set();
+let paused = reducedMotion.matches;
+
+for (const image of previews) {
+  image.dataset.poster = image.getAttribute("src");
+}
+
+function updatePreviews() {
+  for (const image of previews) {
+    const source = !paused && visiblePreviews.has(image) ?
+      image.dataset.gif : image.dataset.poster;
+    if (image.getAttribute("src") !== source) image.setAttribute("src", source);
+  }
+  motionToggle.textContent = paused ? "Reproducir demos" : "Pausar demos";
+  motionToggle.setAttribute("aria-pressed", String(paused));
+}
+
+const previewObserver = new IntersectionObserver(entries => {
+  for (const entry of entries) {
+    if (entry.isIntersecting) visiblePreviews.add(entry.target);
+    else visiblePreviews.delete(entry.target);
+  }
+  updatePreviews();
+});
+for (const image of previews) previewObserver.observe(image);
+motionToggle.addEventListener("click", () => {
+  paused = !paused;
+  updatePreviews();
+});
+reducedMotion.addEventListener("change", () => {
+  paused = reducedMotion.matches;
+  updatePreviews();
+});
+updatePreviews();
+motionToggle.hidden = false;

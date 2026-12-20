@@ -1,6 +1,6 @@
 # Open Source
 
-Catálogo de los proyectos open source de [asancheza](https://github.com/asancheza), con una apariencia inspirada en Kube Commander: diseño minimalista, temas claro y oscuro, tarjetas y estética de terminal.
+Catálogo de los proyectos open source de [asancheza](https://github.com/asancheza), con una estética cercana a Linear: tipografía grande, fondos sobrios, separadores finos, temas claro y oscuro, y secciones amplias con demos en primer plano.
 
 **[Explorar el catálogo](https://alejandrosanchezacosta.com/opensource/)**
 
@@ -24,7 +24,13 @@ Sitio estático sin dependencias ni compilación. Desde la raíz del repositorio
 python3 -m http.server 8000
 ```
 
-Abre <http://localhost:8000>. Las tarjetas y enlaces funcionan sin JavaScript; JavaScript añade filtros por categoría y cambio de tema. El tema inicial respeta la preferencia del sistema y el cambio manual dura hasta recargar la página.
+Abre <http://localhost:8000>. Los proyectos, imágenes estáticas y enlaces funcionan sin JavaScript; JavaScript añade filtros por categoría, cambio de tema y reproducción de GIFs visibles. El tema inicial respeta la preferencia del sistema y el cambio manual dura hasta recargar la página.
+
+## Demos
+
+Cada proyecto tiene una vista previa amplia. Kube Commander, KubeGraph y ArgoRun utilizan sus grabaciones publicadas, enlazadas desde sus webs originales. Los otros seis GIFs son recorridos grabados de las webs públicas de los proyectos (en CloudTidy, de su simulador web con datos sintéticos), no grabaciones de aplicaciones ejecutándose contra infraestructura real. Cada vista previa indica su procedencia.
+
+Los GIFs locales están en `media/`, junto con un PNG estático del inicio de cada recorrido. Las animaciones solo se cargan cuando entran en pantalla, se pueden pausar y respetan `prefers-reduced-motion`. Sin JavaScript se muestran las imágenes estáticas.
 
 ## Publicación
 
@@ -34,7 +40,7 @@ El dominio `alejandrosanchezacosta.com` está configurado en el sitio principal 
 
 ## Contribuir
 
-Para actualizar el catálogo, modifica las tarjetas de `index.html` y la tabla de este README. Puedes proponer cambios mediante un issue o pull request. Para reportar problemas o contribuir a una herramienta, utiliza el repositorio de ese proyecto.
+Para actualizar el catálogo, modifica las secciones de `index.html` y la tabla de este README. Puedes proponer cambios mediante un issue o pull request. Para reportar problemas o contribuir a una herramienta, utiliza el repositorio de ese proyecto.
 
 ## Licencia
 
