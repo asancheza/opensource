@@ -4,6 +4,8 @@ An open source project catalog by [asancheza](https://github.com/asancheza), wit
 
 **[Explore the catalog](https://alejandrosanchezacosta.com/opensource/)**
 
+The header links to the [blog](https://alejandrosanchezacosta.com/blog/). Its icon-only theme control shows the theme available on activation, with an accessible label and tooltip.
+
 | Project | Description | Website | Source |
 | --- | --- | --- | --- |
 | Kube HEC | An optimized log forwarder for Splunk. | [Website](https://alejandrosanchezacosta.com/kube-hec/) | [GitHub](https://github.com/asancheza/kube-hec) |

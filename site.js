@@ -6,8 +6,11 @@ const systemTheme = window.matchMedia("(prefers-color-scheme: light)");
 function updateThemeButton() {
   const theme = document.documentElement.dataset.theme ||
     (systemTheme.matches ? "light" : "dark");
-  themeToggle.textContent = theme === "dark" ? "Light theme" : "Dark theme";
-  themeToggle.setAttribute("aria-label", `Switch to ${themeToggle.textContent.toLowerCase()}`);
+  const nextTheme = theme === "dark" ? "light" : "dark";
+  themeToggle.dataset.nextTheme = nextTheme;
+  const label = `Switch to ${nextTheme} theme`;
+  themeToggle.setAttribute("aria-label", label);
+  themeToggle.setAttribute("title", label);
 }
 
 themeToggle.addEventListener("click", () => {

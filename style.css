@@ -51,6 +51,10 @@ nav { display: flex; justify-content: space-between; align-items: center; min-he
 .mark { display: grid; place-items: center; width: 22px; height: 22px; border-radius: 50%; background: var(--text); color: var(--bg); font-size: 20px; font-weight: 500; }
 .nav-actions { display: flex; align-items: center; gap: 28px; font-size: 13px; }
 .nav-actions a { color: var(--muted); }
+#theme-toggle { display: grid; place-items: center; width: 36px; height: 36px; padding: 8px; flex-shrink: 0; }
+#theme-toggle svg { display: none; width: 18px; height: 18px; }
+#theme-toggle[data-next-theme="light"] .sun-icon,
+#theme-toggle[data-next-theme="dark"] .moon-icon { display: block; }
 button, .button { border: 1px solid var(--line); border-radius: 7px; background: var(--panel); color: var(--text); }
 button { padding: 7px 12px; }
 .hero { padding: 116px 0 0; }
